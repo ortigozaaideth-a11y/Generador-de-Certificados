@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Certificados</title>
+  <link rel="stylesheet" href="certificado.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <h1>Generador de Certificados</h1>
+        <p>Ingresa los datos del alumno y obtén un certificado listo para imprimir.</p>
+      </div>
+      <button id="printBtn" type="button">Imprimir certificado</button>
+    </header>
+
+    <section class="editor">
+      <div class="card">
+        <h2>Datos del certificado</h2>
+        <label for="inputNombre">Nombre</label>
+        <input id="inputNombre" type="text" placeholder="Juan Pérez" autofocus>
+
+        <label for="inputCurso">Curso</label>
+        <input id="inputCurso" type="text" placeholder="Programación Web">
+
+        <label for="inputFecha">Fecha</label>
+        <input id="inputFecha" type="date">
+
+        <p class="helper">Tu certificado se actualizará automáticamente mientras escribes.</p>
+      </div>
+    </section>
+
+    <section class="preview">
+      <div class="card preview-card">
+        <div class="cert-preview">
+          <div id="certificado" class="certificado">
+            <div class="cert-header">
+              <p class="subtitulo">CERTIFICADO DE APROBACIÓN</p>
+              <h1>Este certificado se otorga a</h1>
+            </div>
+
+            <h2 id="nombreVista">Nombre del alumno</h2>
+
+            <p class="texto">Por haber completado satisfactoriamente el curso de</p>
+            <p class="curso" id="cursoVista">Nombre del curso</p>
+
+            <div class="cert-footer">
+              <p>Fecha: <span id="fechaVista">DD/MM/AAAA</span></p>
+              <p class="firma">__________________________</p>
+              <p class="firma-label">Firma autorizada</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="certificado.js"></script>
+</body>
+</html>
